@@ -1,5 +1,5 @@
 package com.example.askmeanything
 
 object Constants {
-    val apiKey = ""
+    const val modelName = "gemini-3.5-flash-lite"
 }
